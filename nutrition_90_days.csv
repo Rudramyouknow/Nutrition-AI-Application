@@ -1,0 +1,271 @@
+Username ,date,meal_type,foods,calories,protein_g,carbs_g,fat_g,iron_mg,calcium_mg,vitamin_a_iu,vitamin_c_mg
+Admin,23-08-2025,breakfast,Oatmeal with fruits,320,19,45,8,2.1,150,300,20
+Admin,23-08-2025,lunch,"Chapati, paneer curry",580,35,60,18,2,200,378,25
+Admin,23-08-2025,dinner,Dosa & chutney,500,13,60,18,1,50,150,0
+Admin,24-08-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,250,15
+Admin,24-08-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,200,10
+Admin,24-08-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,25-08-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,200,0
+Admin,25-08-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,278,30
+Admin,25-08-2025,dinner,Dosa & chutney,500,10,60,18,1,50,300,0
+Admin,26-08-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,150,0
+Admin,26-08-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,125,8
+Admin,26-08-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,27-08-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,27-08-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,27-08-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,28-08-2025,breakfast,Poha,300,28,75,7,6,90,200,10
+Admin,28-08-2025,lunch,Chicken curry & rice,650,62,80,22,7,230,300,20
+Admin,28-08-2025,dinner,Chapati & vegetable curry,520,26,95,14,5,180,200,40
+Admin,29-08-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,29-08-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,29-08-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,30-08-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,30-08-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,30-08-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,31-08-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,31-08-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,31-08-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,1-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,1-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,1-09-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,2-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,2-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,2-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,3-09-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,3-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,3-09-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,4-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,4-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,4-09-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,5-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,5-09-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,5-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,6-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,6-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,6-09-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,7-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,7-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,150,30
+Admin,7-09-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,8-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,170,20
+Admin,8-09-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,8-09-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,9-09-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,9-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,9-09-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,10-09-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,10-09-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,10-09-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,11-09-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,11-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,350,30
+Admin,11-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,12-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,200,0
+Admin,12-09-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,12-09-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,13-09-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,13-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,13-09-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,14-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,14-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,14-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,15-09-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,15-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,15-09-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,16-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,16-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,16-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,17-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,300,20
+Admin,17-09-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,150,8
+Admin,17-09-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,200,20
+Admin,18-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,18-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,18-09-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,19-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,19-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,19-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,20-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,20-09-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,20-09-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,21-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,21-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,21-09-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,22-09-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,22-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,22-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,23-09-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,23-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,23-09-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,24-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,24-09-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,24-09-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,100,20
+Admin,25-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,100,0
+Admin,25-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,250,10
+Admin,25-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,26-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,26-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,26-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,27-09-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,27-09-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,27-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,28-09-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,28-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,28-09-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,29-09-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,29-09-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,29-09-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,30-09-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,30-09-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,30-09-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,1-10-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,1-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,1-10-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,2-10-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,2-10-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,2-10-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,200,20
+Admin,3-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,100,20
+Admin,3-10-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,300,25
+Admin,3-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,150,5
+Admin,4-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,4-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,4-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,5-10-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,5-10-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,5-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,6-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,6-10-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,6-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,7-10-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,7-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,7-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,8-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,8-10-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,8-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,9-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,9-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,9-10-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,10-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,10-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,10-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,11-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,11-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,11-10-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,12-10-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,12-10-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,12-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,13-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,13-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,130,10
+Admin,13-10-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,260,25
+Admin,14-10-2025,breakfast,Poha,300,8,50,7,1,40,300,10
+Admin,14-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,14-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,15-10-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,15-10-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,15-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,16-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,16-10-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,16-10-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,17-10-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,17-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,17-10-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,18-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,18-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,18-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,19-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,19-10-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,19-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,20-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,20-10-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,20-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,21-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,21-10-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,21-10-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,22-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,22-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,22-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,23-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,23-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,23-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,24-10-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,24-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,24-10-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,25-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,25-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,25-10-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,26-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,350,15
+Admin,26-10-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,26-10-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,100,25
+Admin,27-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,27-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,27-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,28-10-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,56
+Admin,28-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,9
+Admin,28-10-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,20
+Admin,29-10-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,29-10-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,300,25
+Admin,29-10-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,150,25
+Admin,30-10-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,100,0
+Admin,30-10-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,30-10-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,31-10-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,31-10-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,31-10-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,1-11-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,1-11-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,1-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,2-11-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,2-11-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,2-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,3-11-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,200,0
+Admin,3-11-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,150,25
+Admin,3-11-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,4-11-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,4-11-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,4-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,5-11-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,5-11-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,5-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,6-11-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,6-11-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,6-11-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,7-11-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,7-11-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,7-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,8-11-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,8-11-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,8-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,9-11-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,9-11-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,9-11-2025,dinner,Grilled chicken & salad,560,35,25,20,3,70,300,25
+Admin,10-11-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,10-11-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,10-11-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,11-11-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,11-11-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,11-11-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,12-11-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,400,0
+Admin,12-11-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,12-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,13-11-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,13-11-2025,lunch,"Rice, dal, sabzi",600,20,75,20,2.5,120,450,30
+Admin,13-11-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,14-11-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,14-11-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,14-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,15-11-2025,breakfast,Oatmeal with fruits,320,12,45,8,2.1,150,500,20
+Admin,15-11-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,15-11-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,16-11-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,200,15
+Admin,16-11-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,150,25
+Admin,16-11-2025,dinner,Dosa & chutney,500,10,60,18,1,50,150,0
+Admin,17-11-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,17-11-2025,lunch,"Chapati, paneer curry",580,22,60,18,2,200,500,25
+Admin,17-11-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,18-11-2025,breakfast,Poha,300,8,50,7,1,40,200,10
+Admin,18-11-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,18-11-2025,dinner,Khichdi & pickle,480,12,68,12,1.4,90,250,5
+Admin,19-11-2025,breakfast,Idli & sambar,350,10,55,6,1.2,60,300,15
+Admin,19-11-2025,lunch,Chicken curry & rice,650,32,70,22,2.8,80,300,10
+Admin,19-11-2025,dinner,Chapati & vegetable curry,520,16,65,14,2.2,140,400,20
+Admin,20-11-2025,breakfast,Boiled eggs & toast,280,18,22,10,1.8,80,100,0
+Admin,20-11-2025,lunch,Veg pulao & curd,550,14,72,15,1.5,160,350,8
+Admin,20-11-2025,dinner,Dosa & chutney,500,10,60,18,1,50,250,0

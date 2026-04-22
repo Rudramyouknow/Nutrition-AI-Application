@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nutrition AI Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+margin:0;
+display:flex;
+justify-content:center;   /* horizontal center */
+align-items:center;       /* vertical center */
+background-image:url("/mnt/data/Spoonified.png");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+font-family:'Poppins',sans-serif;
+}
+
+/* LOGIN CARD */
+
+/* .login-container{
+width:360px;
+background:white;
+padding:40px;
+border-radius:16px;
+box-shadow:0 15px 40px rgba(0,0,0,0.25);
+transition:0.3s;
+transform:scale(1);
+} */
+
+.login-container{
+width:320px;
+padding:32px;
+background:rgba(255,255,255,0.25);
+border-radius:16px;
+border:1px solid rgba(255,255,255,0.3);
+backdrop-filter:blur(12px);
+-webkit-backdrop-filter:blur(12px);
+box-shadow:0 20px 50px rgba(0,0,0,0.25);
+transition:0.3s;
+
+}
+
+.login-container:hover{
+transform:scale(1.03);
+box-shadow:0 30px 70px rgba(0,0,0,0.35);
+
+}
+
+/* TITLE */
+
+.login-container h2{
+margin-bottom:25px;
+font-weight:600;
+color:#222;
+text-align:center;
+}
+
+/* INPUT GROUP */
+
+.input-group{
+margin-bottom:20px;
+position:relative;
+}
+
+.input-group label{
+font-size:13px;
+color:#555;
+}
+
+.input-group input{
+width:100%;
+padding:11px 38px 11px 11px;
+margin-top:6px;
+border-radius:7px;
+border:1px solid #ccc;
+font-size:14px;
+outline:none;
+transition:0.3s;
+}
+
+.input-group input:focus{
+border-color:#00a86b;
+box-shadow:0 0 6px rgba(0,168,107,0.35);
+}
+
+/* EYE ICON */
+
+.toggle-password{
+position:absolute;
+right:10px;
+top:36px;
+cursor:pointer;
+color:#777;
+font-size:15px;
+}
+
+.toggle-password:hover{
+color:#00a86b;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn{
+width:100%;
+padding:11px;
+border:none;
+border-radius:7px;
+background:#00a86b;
+color:white;
+font-size:14px;
+font-weight:500;
+cursor:pointer;
+transition:0.25s;
+}
+
+.login-btn:hover{
+background:#00db1d;
+transform:translateY(-1px);
+}
+
+
+
+/* FOOTER */
+
+.footer-text{
+margin-top:15px;
+font-size:12px;
+color:#777;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<h2>Spoonified</h2>
+
+<form method="POST" action="/login">
+
+<div class="input-group">
+<label>Username</label>
+<input type="text" name="username" required>
+</div>
+
+<div class="input-group">
+<label>Password</label>
+<input type="password" name="password" id="password" required>
+<i class="fa-solid fa-eye toggle-password" id="eye" onclick="togglePassword()"></i>
+</div>
+
+<button class="login-btn">Login</button>
+
+</form>
+
+<div class="footer-text">
+Secure Login System
+</div>
+
+</div>
+
+<script>
+
+function togglePassword(){
+
+const password=document.getElementById("password");
+const eye=document.getElementById("eye");
+
+if(password.type==="password"){
+
+password.type="text";
+eye.classList.remove("fa-eye");
+eye.classList.add("fa-eye-slash");
+
+}else{
+
+password.type="password";
+eye.classList.remove("fa-eye-slash");
+eye.classList.add("fa-eye");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spoonified Nutrition App</title>
+
+<style>
+    body, html { 
+        height: 100%; 
+        margin: 0; 
+        font-family: 'Segoe UI', sans-serif; 
+        background: #f5f5f5; 
+    }
+
+    /* HEADER */
+    .header { 
+        background-color: #00ce4b; 
+        color: white; 
+        padding: 10px 16px; 
+        display: flex; 
+        align-items: center; 
+        position: fixed; 
+        top: 0; 
+        width: 100%; 
+        z-index: 1000; 
+    }
+
+    .header img { 
+        border-radius: 50%; 
+        width: 40px; 
+        height: 40px; 
+        margin-right: 15px; 
+        background: white; 
+    }
+
+    /* CHAT AREA */
+    #chat-container { 
+        display: flex; 
+        flex-direction: column; 
+        height: 100vh; 
+        padding-top: 60px; 
+        padding-bottom: 90px; 
+        background-image: url('https://images.unsplash.com/photo-1617196033990-27c0c49a518b?auto=format&fit=crop&w=800&q=80'); 
+        background-size: cover;
+        background-position: center;
+    }
+
+    #messages { 
+        flex: 1; 
+        overflow-y: auto; 
+        padding: 20px; 
+        display: flex; 
+        flex-direction: column; 
+        gap: 14px; 
+    }
+
+    /* MESSAGE BUBBLES */
+    .bubble { 
+        max-width: 72%; 
+        padding: 12px 16px; 
+        border-radius: 16px; 
+        font-size: 14.5px; 
+        line-height: 1.5;
+        white-space: pre-wrap; 
+        box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+
+    /* USER MESSAGE (RIGHT) */
+    .user { 
+        align-self: flex-end; 
+        background: #00ce4b;
+        color: white;
+        border-bottom-right-radius: 4px;
+    }
+
+    /* BOT MESSAGE (LEFT) */
+    .bot { 
+        align-self: flex-start; 
+        background: #ffffff;
+        color: #1f2937;
+        border-bottom-left-radius: 4px;
+    }
+
+    .time {
+        font-size: 10px;
+        color: #9ca3af;
+        text-align: right;
+        margin-top: 4px;
+    }
+
+    /* INPUT BAR */
+    .input-bar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.98);
+    padding: 14px;              /* 🔹 increase padding */
+    display: flex;
+    align-items: center;        /* 🔹 center button vertically */
+    box-sizing: border-box;
+}
+
+    input { 
+        flex: 1; 
+        border: 1px solid #ddd; 
+        padding: 12px 16px; 
+        border-radius: 25px; 
+        outline: none; 
+        font-size: 14px;
+    }
+
+    button {
+    background: #22c55e;
+    color: white;
+    border: none;
+    width: 48px;               /* 🔹 slightly bigger */
+    height: 48px;              /* 🔹 prevents cutting */
+    border-radius: 50%;
+    margin-left: 12px;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+canvas {
+    max-width: 100%;
+}
+
+.bot canvas {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+
+    /* TYPING */
+    #typingIndicator { 
+        font-size: 17px; 
+        color: #374151; 
+        padding: 6px 14px; 
+        display: none; 
+    }
+
+    .dots::after {
+        content: '';
+        animation: dots 1.4s infinite;
+    }
+
+    @keyframes dots {
+        0% { content: ''; }
+        33% { content: '.'; }
+        66% { content: '..'; }
+        100% { content: '...'; }
+    }
+
+.download-report-btn{
+    width: 80%;
+    max-width: 220px;
+    background: linear-gradient(135deg,#22c55e,#16a34a);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 15px auto;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: block;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: all 0.25s ease;
+}
+
+.download-report-btn:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.download-report-btn:active{
+    transform: scale(0.96);
+}
+
+.download-report-btn:hover{
+    background: #15803d;
+    transform: translateY(-2px);
+}
+
+.download-report-btn:active{
+    transform: scale(0.96);
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <img src="https://cdn-icons-png.flaticon.com/512/3462/3462203.png">
+    <div><b>Nutrition AI Advisor</b><br><small>Online</small></div>
+</div>
+
+<div id="chat-container">
+    <div id="messages"></div>
+    <div id="typingIndicator">🤖 Typing...<span class="dots"></span></div>
+</div>
+
+<div class="input-bar">
+    <input type="text" id="userInput" placeholder="Type a message..."
+           onkeypress="if(event.key==='Enter')send()">
+    <button onclick="send()">➤</button>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<!-- <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script> -->
+
+<script>
+const messages = document.getElementById('messages');
+const typingIndicator = document.getElementById('typingIndicator');
+
+let nutritionChart = null;
+let reportMonths = 1; 
+
+window.onload = () => {
+    addBubble("👋 Hi! I'm your Nutrition AI. Ask me about meals, nutrients, or recipes!", 'bot');
+};
+
+// UPDATED FUNCTION (now supports chart)
+function addBubble(text, type, chartData = null, title = "") {
+
+    const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+    const bubble = document.createElement('div');
+    bubble.className = 'bubble ' + type;
+    bubble.innerHTML = `${text}<div class="time">${time}</div>`;
+
+    messages.appendChild(bubble);
+
+    // 🔥 If chart data exists and message is from bot
+    if (chartData && type === 'bot') {
+
+            if (title) {
+        const heading = document.createElement('h3');
+        heading.innerText = title;
+        heading.style.textAlign = "center";
+        heading.style.marginBottom = "15px";
+        heading.style.fontSize = "18px";
+        heading.style.fontWeight = "600";
+        heading.style.color = "#1f2937";
+        bubble.appendChild(heading);
+    }
+
+        const chartContainer = document.createElement('div');
+        chartContainer.style.width = "380px";
+        chartContainer.style.height = "260px";
+        chartContainer.style.margin = "10px auto";
+
+        const canvas = document.createElement('canvas');
+
+        chartContainer.appendChild(canvas);
+        bubble.appendChild(chartContainer);
+
+const downloadBtn = document.createElement("button");
+downloadBtn.className = "download-report-btn";
+downloadBtn.innerHTML = "⬇ Download PDF Report";
+
+// CLICK FUNCTION
+downloadBtn.onclick = function(){
+
+    fetch(`/download-report?months=${reportMonths}`)
+    .then(response => response.blob())
+    .then(blob => {
+
+        const url = window.URL.createObjectURL(blob);
+
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = reportMonths + "_month_nutrition_report.pdf";
+
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+
+    });
+
+};
+
+
+// ADD BUTTON TO CHAT BUBBLE
+bubble.appendChild(downloadBtn);
+
+
+
+        if (nutritionChart) {
+            nutritionChart.destroy();
+        }
+
+// nutritionChart = new Chart(canvas, {
+//     type: 'pie',
+//     data: {
+//         // labels: [
+//         //     'Protein',
+//         //     'Carbs',
+//         //     'Fat',
+//         //     'Iron',
+//         //     'Calcium',
+//         //     'Vitamin A',
+//         //     'Vitamin C'
+//         // ],
+
+//             labels: [
+//         'Protein (%)',
+//         'Carbs (%)',
+//         'Fat (%)',
+//         'Iron (%)',
+//         'Calcium (%)',
+//         'Vitamin A (%)',
+//         'Vitamin C (%)'
+//         ],
+
+//         datasets: [{
+//             data: [
+//                 chartData.protein || 0,
+//                 chartData.carbs || 0,
+//                 chartData.fat || 0,
+//                 chartData.iron || 0,
+//                 chartData.calcium || 0,
+//                 chartData.vitamin_a || 0,
+//                 chartData.vitamin_c || 0
+//             ],
+//             backgroundColor: [
+//                 '#2563EB',   // Protein - Blue
+//                 '#DC2626',   // Carbs - Red
+//                 '#F59E0B',   // Fat - Amber
+//                 '#00FFFF',   // Iron - Dark Red
+//                 '#059669',   // Calcium - Emerald
+//                 '#7C3AED',   // Vitamin A - Purple
+//                 '#6B7280'    // Vitamin C - Gray
+//             ],
+//             borderColor: '#ffffff',
+//             borderWidth: 2
+//         }]
+//     },
+//     options: {
+//         responsive: true,
+//         plugins: {
+//             legend: {
+//                 position: 'bottom',
+//                 labels: {
+//                     padding: 15,
+//                     font: {
+//                         size: 13,
+//                         weight: '500'
+//                     }
+//                 }
+//             }
+//         }
+//     }
+// });
+
+
+nutritionChart = new Chart(canvas, {
+    type: 'doughnut',
+
+    data: {
+        labels: [
+            'Protein (%)',
+            'Carbs (%)',
+            'Fat (%)',
+            'Iron (%)',
+            'Calcium (%)',
+            'Vitamin A (%)',
+            'Vitamin C (%)'
+        ],
+
+        datasets: [{
+            data: [
+                chartData.protein || 0,
+                chartData.carbs || 0,
+                chartData.fat || 0,
+                chartData.iron || 0,
+                chartData.calcium || 0,
+                chartData.vitamin_a || 0,
+                chartData.vitamin_c || 0
+            ],
+
+            backgroundColor: [
+                '#3B82F6',   // Protein
+                '#F97316',   // Carbs
+                '#FACC15',   // Fat
+                '#EF4444',   // Iron
+                '#10B981',   // Calcium
+                '#8B5CF6',   // Vitamin A
+                '#06B6D4'    // Vitamin C
+            ],
+
+            borderColor: "#ffffff",
+            borderWidth: 3,
+            hoverOffset: 12
+        }]
+    },
+
+    options: {
+
+        responsive: true,
+        maintainAspectRatio: true,
+
+        animation: {
+            animateRotate: true,
+            animateScale: true
+        },
+
+        cutout: "60%",
+
+        plugins: {
+
+            legend: {
+                position: 'bottom',
+                labels: {
+                    padding: 18,
+                    boxWidth: 14,
+                    font: {
+                        size: 13,
+                        weight: 'bold'
+                    }
+                }
+            },
+
+            tooltip: {
+                callbacks: {
+                    label: function(context) {
+
+                        const value = context.raw;
+
+                        const total = context.dataset.data.reduce(
+                            (a,b)=>a+b,0
+                        );
+
+                        const percent = total ? ((value/total)*100).toFixed(1) : 0;
+
+                        return context.label + ": " + percent + "%";
+                    }
+                }
+            }
+
+        }
+    }
+});
+
+
+    }
+
+    messages.scrollTop = messages.scrollHeight;
+}
+
+
+async function send() {
+
+    const input = document.getElementById('userInput');
+    const val = input.value.trim();
+    if (!val) return;
+
+     // Detect months from user message
+    const match = val.match(/(\d+)\s*month/);
+
+    if(match){
+        reportMonths = parseInt(match[1]);
+    }else{
+        reportMonths = 1;
+    }
+
+    addBubble(val, 'user');
+    input.value = '';
+
+    typingIndicator.style.display = 'block';
+
+    try {
+
+        const res = await fetch('/chat', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: val })
+        });
+
+        const contentType = res.headers.get("content-type");
+
+        // 🔥 HANDLE PDF DOWNLOAD
+        if (contentType && contentType.includes("application/pdf")) {
+
+            const blob = await res.blob();
+            const url = window.URL.createObjectURL(blob);
+
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = "nutrition_report.pdf";
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+
+            typingIndicator.style.display = 'none';
+            return;
+        }
+
+        // ✅ HANDLE NORMAL RESPONSE
+        const data = await res.json();
+
+        setTimeout(() => {
+            typingIndicator.style.display = 'none';
+            addBubble(data.response, 'bot', data.chart || null, data.title || "");
+        }, 1500);
+
+    } catch {
+
+        typingIndicator.style.display = 'none';
+        addBubble("⚠️ Something went wrong. Please try again.", 'bot');
+    }
+}
+
+
+</script>
+
+</body>
+</html>
